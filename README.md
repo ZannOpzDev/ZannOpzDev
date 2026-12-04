@@ -66,7 +66,7 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 
 <!--Trophies Section-->   
 <h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
-<p align="center">
+<p align="center"></p>
 <div align="center">
 <p align="center">
 <!-- Trophies Section -->
