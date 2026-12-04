@@ -51,8 +51,7 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 <div align="center">
 
 ![Alt text](https://spotify-recently-played-readme.vercel.app/api?user=31k6ngdugvguxcp2hxrl5bywa3ia)
-![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31k6ngdugvguxcp2hxrl5bywa3ia)
-</div>
+
 
 # 📊 GitHub Stats:
 !<img src ="Image/line2.gif" align ="right">
