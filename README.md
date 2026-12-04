@@ -81,11 +81,6 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
     height="100"
     alt="GitHub Trophy"></div>
 
-<div align="center">
-  <p align="center">
-    <!-- Letakkan badge atau trophy GitHub kamu di sini -->
-  </p>
-</div>
 
 
 
