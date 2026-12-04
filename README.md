@@ -65,27 +65,10 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 
 <!--Trophies Section-->   
 <h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
-<p align="center">
+<div align="center">
 <img src="https://media.tenor.com/0ENB5HuTH0gAAAAi/trophy-beker.gif"  width="100px" height="100px"></p>
 <div align="center">
-<p align="center">
-
-
-<!-- Trophies Section -->
-<h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
-
-<div align="center">
-  <img
-    src="https://media.tenor.com/0ENB5HuTH0gAAAAi/trophy-beker.gif"
-    width="100"
-    height="100"
-    alt="GitHub Trophy"></div>
-
-
-
-
-
-  
+<p align="center">  
   <a href="https://github.com/Kiran1689">
     <picture>
        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-ruddy.vercel.app/?username=Kiran1689&no-bg=true&row=2&column=6&margin-w=20&margin-h=20&theme=monokai">
