@@ -74,11 +74,6 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
        alt="Trophy Animation">
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=USERNAME_GITHUB&theme=radical&no-frame=true&no-bg=true&column=6&margin-w=10"
-       alt="GitHub Trophies">
-</p>
-
 
 
 
