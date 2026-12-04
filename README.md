@@ -79,9 +79,7 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
     src="https://media.tenor.com/0ENB5HuTH0gAAAAi/trophy-beker.gif"
     width="100"
     height="100"
-    alt="GitHub Trophy"
-  />
-</div>
+    alt="GitHub Trophy"></div>
 
 <div align="center">
   <p align="center">
