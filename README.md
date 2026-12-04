@@ -63,17 +63,6 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 <br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=zannopz&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-<!--Trophies Section-->   
-<h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
-<div align="center">
-<img src="https://media.tenor.com/0ENB5HuTH0gAAAAi/trophy-beker.gif"
-    width="100"
-    height="100"></p>
-<div align="center"></div>
-<p align="center">
-</p>
-</div>
-
 
 <!-- Trophies Section -->
 <h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
@@ -81,10 +70,7 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
   <img
     src="https://media.tenor.com/0ENB5HuTH0gAAAAi/trophy-beker.gif"
     width="100"
-    height="100"
-    alt="GitHub Trophy"
-  />
-</div>
+    height="100"></div>
 
 <div align="center">
   <p align="center">
