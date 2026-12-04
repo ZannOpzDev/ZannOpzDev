@@ -68,7 +68,7 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 <div align="center">
 <img src="https://media.tenor.com/0ENB5HuTH0gAAAAi/trophy-beker.gif"
     width="100"
-    height="100"/>
+    height="100"></p>
 <div align="center"></div>
 <p align="center">
 </p>
