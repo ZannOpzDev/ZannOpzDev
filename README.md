@@ -73,12 +73,6 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
        width="100"
        alt="Trophy Animation">
 </p>
-
-
-
-
-
-  
   <a href="https://github.com/Kiran1689">
     <picture>
        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-ruddy.vercel.app/?username=Kiran1689&no-bg=true&row=2&column=6&margin-w=20&margin-h=20&theme=monokai">
@@ -92,7 +86,14 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
     </picture>
   </a>
 </p>
-<a href="https://www.credential.net/02b3d274-2d8d-44d7-b23d-dd7dd84393be" title="Certified Prefect Associate"><img src="Image/certi.png" alt="Certified Prefect Associate badge" width="10%" height="" /></a>
+
+
+
+
+
+
+
+<a href="https://www.credential.net/02b3d274-2d8d-44d7-b23d-dd7dd84393be" title="Certified Prefect Associate"><img src="Image/certi.png" alt="Certified Prefect Associate badge" width="10%" height" /></a>="
 
 <div align="center">
 <a href="https://github.com/piyushsuthar/github-readme-quotes">
