@@ -102,3 +102,38 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 
 <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> :)</em>
 
+
+
+
+
+
+
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,50:30105e,100:00d9ff&height=220&section=header&text=ZANN%20OPZ&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=DIGITAL%20CREATOR%20%2F%20DEVELOPER&descAlignY=58&descSize=16&animation=fadeIn" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Frontend+Developer;Roblox+Developer;UI%2FUX+Designer;Database+Explorer;Learning+Cybersecurity;Code.+Create.+Repeat." />
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-09090f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZannOpzDev)
+[![Profile Views](https://komarev.com/ghpvc/?username=ZannOpzDev&style=for-the-badge&color=7B2FFF&label=PROFILE+VIEWS)](https://github.com/ZannOpzDev)
+[![Spotify](https://img.shields.io/badge/Spotify-09090f?style=for-the-badge&logo=spotify&logoColor=1DB954)](https://open.spotify.com/)
+
+</div>
+
+---
+
+## `01` // WHO AM I?
+
+```bash
+┌──[ZANN@DEV]─[~]
+└─$ whoami
+
+> Name       : Zann Opz
+> Role       : Digital Creator & Developer
+> Focus      : Frontend / Web Development
+> Side Quest : Roblox Development
+> Learning   : Cybersecurity & Linux
+> Philosophy : Code. Chill. Repeat.
