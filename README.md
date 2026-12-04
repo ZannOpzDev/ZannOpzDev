@@ -64,29 +64,21 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=zannopz&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 
-<!--Trophies Section-->   
-<h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
-<p align="center">
-  <img src="https://media.tenor.com/0ENB5HuTH0gAAAAi/trophy-beker.gif"  width="100px" height="100px"></p>
-<div align="center">
-<p align="center">
-<!-- Trophies Section -->
+
+<!-- GITHUB TROPHIES -->
 <h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
 
-<div align="center">
-  <img
-    src="https://media.tenor.com/0ENB5HuTH0gAAAAi/trophy-beker.gif"
-    width="100"
-    height="100"
-    alt="GitHub Trophy"
-  />
-</div>
+<p align="center">
+  <img src="https://media.tenor.com/0ENB5HuTH0gAAAAi/trophy-beker.gif"
+       width="100"
+       alt="Trophy Animation">
+</p>
 
-<div align="center">
-  <p align="center">
-    <!-- Letakkan badge atau trophy GitHub kamu di sini -->
-  </p>
-</div>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=USERNAME_GITHUB&theme=radical&no-frame=true&no-bg=true&column=6&margin-w=10"
+       alt="GitHub Trophies">
+</p>
+
 
 
 
