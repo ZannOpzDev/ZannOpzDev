@@ -64,7 +64,9 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=zannopz&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 
-
+<!--Trophies Section-->   
+<h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
+<p align="center">
 <div align="center">
 <p align="center">
 <!-- Trophies Section -->
