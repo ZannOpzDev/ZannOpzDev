@@ -107,33 +107,41 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 
 
 
+<div align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,angular" />
+<img src="https://skillicons.dev/icons?i=php,mysql,sqlite" />
+<img src="https://skillicons.dev/icons?i=vscode,git,github,linux,figma,python" />
+</div>
 
+<div align="center">
+<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_SPOTIFY_USER_ID&cover_image=true&theme=novatorem&show_offline=false&background_color=09090f&interchange=false&bar_color=00d9ff&bar_color_cover=true" width="350"/>
+</div>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,50:30105e,100:00d9ff&height=220&section=header&text=ZANN%20OPZ&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=DIGITAL%20CREATOR%20%2F%20DEVELOPER&descAlignY=58&descSize=16&animation=fadeIn" width="100%"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ZannOpzDev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=09090f&title_color=00d9ff&icon_color=9b5cff&text_color=ffffff" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Frontend+Developer;Roblox+Developer;UI%2FUX+Designer;Database+Explorer;Learning+Cybersecurity;Code.+Create.+Repeat." />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZannOpzDev&layout=compact&theme=tokyonight&hide_border=true&bg_color=09090f&title_color=00d9ff&text_color=ffffff" />
 
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-09090f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZannOpzDev)
-[![Profile Views](https://komarev.com/ghpvc/?username=ZannOpzDev&style=for-the-badge&color=7B2FFF&label=PROFILE+VIEWS)](https://github.com/ZannOpzDev)
-[![Spotify](https://img.shields.io/badge/Spotify-09090f?style=for-the-badge&logo=spotify&logoColor=1DB954)](https://open.spotify.com/)
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=ZannOpzDev&theme=tokyonight&hide_border=true&background=09090f&ring=00d9ff&fire=9b5cff&currStreakLabel=00d9ff" />
 
 </div>
+<div align="center">
 
----
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ZannOpzDev&bg_color=09090f&color=00d9ff&line=9b5cff&point=ffffff&area=true&hide_border=true" width="100%"/>
 
-## `01` // WHO AM I?
+</div>
+<div align="center">
 
-```bash
-┌──[ZANN@DEV]─[~]
-└─$ whoami
 
-> Name       : Zann Opz
-> Role       : Digital Creator & Developer
-> Focus      : Frontend / Web Development
-> Side Quest : Roblox Development
-> Learning   : Cybersecurity & Linux
-> Philosophy : Code. Chill. Repeat.
+
+
+<br/><br/>
+
+BUILD SOMETHING DIFFERENT.
+
+Stay curious. Keep creating. Never stop exploring.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9ff,50:30105e,100:09090f&height=120&section=footer" width="100%"/>
+
+</div>
