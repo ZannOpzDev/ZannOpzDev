@@ -67,6 +67,9 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 <p></p>
 <p></p>
 
+
+<a><img src="https://i.pinimg.com/originals/04/15/cf/0415cfd2c29540261c950ed839829e63.gif" width="30%" height="30%" title="🙂" align="right"></a>
+
 <div align="center">
 <img src="https://www.gitskins.com/api/readme-reference/hero?username=ZannOpzDev&theme=neon&role=Frontend%20or%20UI/UX%20or%20GAMEDEV&location=Gifu%2C%20Japan&v=readme-reference-2" width="100%" alt="Zann_Opz" />
 <br/>
