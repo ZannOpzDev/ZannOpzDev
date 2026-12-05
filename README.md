@@ -71,9 +71,8 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 </p>
 
 <div align="center">
-  <img src="https://www.gitskins.com/api/readme-reference/hero?username=Zann_Opz&theme=neon&role=Frontend%20Developer%20%7C%20Roblox%20Developer&v=readme-reference-2" width="100%" alt="Zann_Opz" />
-  <br/>
-</div>
+<img src="https://www.gitskins.com/api/readme-reference/hero?username=antfu&theme=neon&role=Frontend%20or%20full-stack%20engineer&location=Gifu%2C%20Japan&v=readme-reference-2" width="100%" alt="Zann_Opz" />
+<br/>
 
 
 
