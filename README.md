@@ -123,3 +123,5 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 <img align='center' src='https://github.com/mayankchaudhary26/Cool-Readme-ideas/blob/master/data/octocat/daftpunktocat-thomas.gif' width='300"'>
 <br>
 <br>
+
+<img align="left" src="https://github.com/mayankchaudhary26/Cool-Readme-ideas/blob/master/data/octocat/daftpunktocat-thomas.gif" width="21%" style="display:inline;"><img align="right" src="https://github.com/mayankchaudhary26/Cool-Readme-ideas/blob/master/data/octocat/daftpunktocat-guy.gif" width="21%" style="display:inline;">
