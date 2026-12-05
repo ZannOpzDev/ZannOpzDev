@@ -37,6 +37,10 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
 </picture>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/asamassekou10/demo-gitskins/output/space-shooter.gif" width="100%" alt="Animated contribution Space Shooter game" />
+</p>
+
 <!--📏LINE-->
 <img src="https://i.imgur.com/dBaSKWF.gif" height="25" width="100%">
 
@@ -64,11 +68,6 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=zannopz&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 <p></p>
 <p></p>
-
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/asamassekou10/demo-gitskins/output/space-shooter.gif" width="100%" alt="Animated contribution Space Shooter game" />
-</p>
 
 <div align="center">
 <img src="https://www.gitskins.com/api/readme-reference/hero?username=ZannOpzDev&theme=neon&role=Frontend%20or%20full-stack%20engineer&location=Gifu%2C%20Japan&v=readme-reference-2" width="100%" alt="Zann_Opz" />
