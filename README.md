@@ -52,6 +52,10 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 <a href="https://spotify-widget.jvillegasd.com/?opened">
   <img src="https://spotify-widget.jvillegasd.com/" width="460" height="240" alt="Now Playing">
 </a>
+<p align="center">
+  <a href="https://stars.github.com/profiles/denvercoder1/">
+    <img src="https://github.com/DenverCoder1/DenverCoder1/assets/20955511/ca15be3f-d00b-438e-91f6-fb5568c1f632" alt="GitHub Star 2023"/></a>
+</p>
 
 
 # 📊 GitHub Stats:
