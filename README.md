@@ -57,7 +57,7 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
   <img src="https://spotify-widget.jvillegasd.com/" width="460" height="240" alt="Now Playing">
 </a>
 
-
+</a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
 # 📊 GitHub Stats:
 !
         </a><br/>
