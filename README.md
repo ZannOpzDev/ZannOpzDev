@@ -1,6 +1,6 @@
 <h1 align="center">~Hi, I'm Zann_Opz~</h1>
 <h3 align="center">FRONTEND DEV | UI/UX WEB DESIGN | GAMEDEV</h3>
-<h4>💻🖌️🎮</h4>
+<h4 align="center">💻🖌️🎮</h4>
 
 
 <div align="center">
