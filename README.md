@@ -44,10 +44,12 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
   <img src="https://raw.githubusercontent.com/asamassekou10/demo-gitskins/output/space-shooter.gif" width="100%" alt="Animated contribution Space Shooter game"/>
 </div>
 <!--📏LINE-->
+<img src="https://i.imgur.com/dBaSKWF.gif" height="25" width="100%">
 
+<div align:"center">
+  
 # 💻 MUSIC:
 
-<img src="https://i.imgur.com/dBaSKWF.gif" height="25" width="100%">
 <p align="center">
 <img center src="https://i.giphy.com/BFzIOcMuI1dRUURqyY.webp" alt="xiao" height="55" width="55">
 <p align="center" color="White">VISIT MUSIC</p>
