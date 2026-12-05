@@ -49,7 +49,9 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 [![Spotify](https://novatorem.vercel.app/api/spotify?background_color=0d1117&border_color=ffffff)](https://open.spotify.com/user/omnitenebris)
 </div>
 <div align="center">
-
+<a href="https://spotify-widget.jvillegasd.com/?opened">
+  <img src="https://spotify-widget.jvillegasd.com/" width="460" height="240" alt="Now Playing">
+</a>
 
 
 # 📊 GitHub Stats:
