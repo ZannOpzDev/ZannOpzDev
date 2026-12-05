@@ -58,7 +58,6 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 </a>
 
 <img src="https://media.giphy.com/media/12oufCB0MyZ1Go/giphy.gif" width="50"></a>
-</a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
 # 📊 GitHub Stats:
 <a><img src="https://i.pinimg.com/originals/04/15/cf/0415cfd2c29540261c950ed839829e63.gif" width="30%" height="30%" title="🙂" align="center"></a>
         </a><br/>
