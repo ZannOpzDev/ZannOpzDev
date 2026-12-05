@@ -59,11 +59,12 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 
 </a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
 # 📊 GitHub Stats:
+<a><img src="https://i.pinimg.com/originals/04/15/cf/0415cfd2c29540261c950ed839829e63.gif" width="30%" height="30%" title="🙂" align="right"></a>
 <img src="https://media.giphy.com/media/12oufCB0MyZ1Go/giphy.gif" width="50"></a>
         </a><br/>
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=zannopz&theme=neon-dark&locale=id)](https://git.io/streak-stats)
 <br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=zannopz&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)<a><img src="https://i.pinimg.com/originals/04/15/cf/0415cfd2c29540261c950ed839829e63.gif" width="30%" height="30%" title="🙂" align="right"></a>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=zannopz&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 <p></p>
 <p></p>
 
