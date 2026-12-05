@@ -14,6 +14,10 @@
 💫 About Me:
 Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to become Frontend and Ui/Ux to make yourself better in the future.<br><br>📌 Favorite stack: HTML, CSS, JavaScript (still going...)<br>🧠 Code by logic, design by soul  <br>☕ Coffee, commitment, sleep<br>🌙 Dark mode adherent | Life in brackets {}<br>🔥Still learning, but my enthusiasm is not half-hearted<br>🤘😎Debug while listening to Dj songs, the best combo.
 
+<p align="center">
+  <a href="https://stars.github.com/profiles/denvercoder1/">
+    <img src="https://github.com/DenverCoder1/DenverCoder1/assets/20955511/ca15be3f-d00b-438e-91f6-fb5568c1f632" alt="GitHub Star 2023"/></a>
+</p>
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.com/channels/@me) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/zann_opz/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fauzan-prasetya-a14198314) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://www.tiktok.com/@zannwazowsky) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@Zann_opz) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:prasetyafauzan005@gmail.com) 
@@ -52,10 +56,6 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 <a href="https://spotify-widget.jvillegasd.com/?opened">
   <img src="https://spotify-widget.jvillegasd.com/" width="460" height="240" alt="Now Playing">
 </a>
-<p align="center">
-  <a href="https://stars.github.com/profiles/denvercoder1/">
-    <img src="https://github.com/DenverCoder1/DenverCoder1/assets/20955511/ca15be3f-d00b-438e-91f6-fb5568c1f632" alt="GitHub Star 2023"/></a>
-</p>
 
 
 # 📊 GitHub Stats:
