@@ -56,6 +56,7 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 
 
 # 📊 GitHub Stats:
+!
 <br>
 <a href="https://github-readme-stats.vercel.app">
             <img width="49%" alt="Stats" src="https://github-readme-stats.vercel.app/api?username=zannopz&count_private=true&theme=neon&show_icons=true\&show=reviews,prs_merged,prs_merged_percentage\&rank_icon=github&hide_border=false">
