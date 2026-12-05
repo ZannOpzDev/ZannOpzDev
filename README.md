@@ -1,5 +1,5 @@
-<h1 align="center">Hi, I'm Zann_Opz</h1>
-<h3 align="center">Front End Developer | UI/UX WEB DESIGN 🐧</h3>
+<h1 align="center">~Hi, I'm Zann_Opz~</h1>
+<h3 align="center">FRONTEND DEV | UI/UX WEB DESIGN | GAMEDEV</h3>
 
 
 <div align="center">
