@@ -70,8 +70,6 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=zannopz&theme=neon-dark&locale=id)](https://git.io/streak-stats)
 <br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=zannopz&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-<p></p>
-<p></p>
 
 <div align="center">
 <img src="https://www.gitskins.com/api/readme-reference/hero?username=ZannOpzDev&theme=neon&role=Frontend%20or%20UI/UX%20or%20GAMEDEV&location=Gifu%2C%20Japan&v=readme-reference-2" width="100%" alt="Zann_Opz" />
