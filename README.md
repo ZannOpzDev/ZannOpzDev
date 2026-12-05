@@ -48,7 +48,9 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="25" width="100%">
 <div align:"center">
 
-<img align="left" src="https://github.com/mayankchaudhary26/Cool-Readme-ideas/blob/master/data/octocat/daftpunktocat-thomas.gif" width="21%" style="display:inline;"><img align="right" src="https://github.com/mayankchaudhary26/Cool-Readme-ideas/blob/master/data/octocat/daftpunktocat-guy.gif" width="21%" style="display:inline;">s
+<img align="left" src="https://github.com/mayankchaudhary26/Cool-Readme-ideas/blob/master/data/octocat/daftpunktocat-thomas.gif" width="21%" style="display:inline;"><img align="right" src="https://github.com/mayankchaudhary26/Cool-Readme-ideas/blob/master/data/octocat/daftpunktocat-guy.gif" width="21%" style="display:inline;">
+
+
 <!---------------------------- -- BAGIAN BARIS MUSIC ------------------------>  
 <h2 align="center">🎼MUSIC:</h2>
 <p align="center">
