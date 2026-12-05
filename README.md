@@ -59,7 +59,7 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 
 </a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
 # 📊 GitHub Stats:
-!
+<img src="https://media.giphy.com/media/12oufCB0MyZ1Go/giphy.gif" width="50">
         </a><br/>
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=zannopz&theme=neon-dark&locale=id)](https://git.io/streak-stats)
 <br/>
