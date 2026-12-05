@@ -66,6 +66,18 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 <p></p>
 
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/asamassekou10/demo-gitskins/output/space-shooter.gif" width="100%" alt="Animated contribution Space Shooter game" />
+</p>
+
+<div align="center">
+  <img src="https://www.gitskins.com/api/readme-reference/hero?username=Zann_Opz&theme=neon&role=Frontend%20Developer%20%7C%20Roblox%20Developer&v=readme-reference-2" width="100%" alt="Zann_Opz" />
+  <br/>
+</div>
+
+
+
+
 <!-- GITHUB TROPHIES -->
 <h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
 
