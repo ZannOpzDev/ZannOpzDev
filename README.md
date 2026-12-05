@@ -48,10 +48,10 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 
 <div align:"center">
   
-# 💻 MUSIC:
+<h2 align="center">MUSIC</h2>
 <p align="center">
 <img center src="https://i.giphy.com/BFzIOcMuI1dRUURqyY.webp" alt="xiao" height="55" width="55">
-<p align="center" color="White">VISIT MUSIC</p>
+<p align="center" color="White">VISIT Zann_Opz</p>
 <p align="center"> <a href="https://gitlab.com/NeiKos496"><img align="center" width=400 src=https://count.getloli.com/@NeiKa0s496?name=NeiKa0s496&theme=love-and-deepspace&padding=5&offset=0&align=center&scale=1.5&pixelated=1&darkmode=auto> </a></p>
 <div align="center">
 
@@ -76,7 +76,6 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 
 <!-- GITHUB TROPHIES -->
 <h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
-
 <p align="center">
   <img src="https://media.tenor.com/0ENB5HuTH0gAAAAi/trophy-beker.gif"
        width="100"
