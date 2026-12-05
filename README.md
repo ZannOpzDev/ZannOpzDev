@@ -45,10 +45,11 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 </div>
 <!--📏LINE-->
 <img src="https://i.imgur.com/dBaSKWF.gif" height="25" width="100%">
-
 <div align:"center">
-  
-<h2 align="center">MUSIC</h2>
+
+
+<!---------------------------- -- BAGIAN BARIS MUSIC ------------------------>  
+<h2 align="center">🎼MUSIC</h2>
 <p align="center">
 <img center src="https://i.giphy.com/BFzIOcMuI1dRUURqyY.webp" alt="xiao" height="55" width="55">
 <p align="center" color="White">VISIT Zann_Opz</p>
