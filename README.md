@@ -30,7 +30,7 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 
 <div align="center">
 
-  <img height="194" src="https://i.pinimg.com/originals/fe/f4/1f/fef41f9945b81122f30e216d02efd0a7.gif" />
+  <img height="194" src="Image/komputer.gif" />
   <img height="194" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3g1bjNwemN4emtxcW5lNTF0MXI2eWJ4eTF4aHI2MmdrdHF4dXVtaCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JqmupuTVZYaQX5s094/giphy.gif" />
 
 </div>
