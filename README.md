@@ -148,7 +148,7 @@ Just a young man whose hobby is writing code & chasing dreams ✨<br>Loyalty to 
 
 
 <img src="Image/Cracked Clown Mask Hoodie Sticker (1).png" width="200" />
-<img src="Image/Hannya Masked Hoodie Gesture (1)(1).png" width="200" />
+<img src="Image/Hannya Masked Hoodie Gesture (1) (1).png" width="200" />
 <img src="Image/Crimson Hooded Skull Mask Duo (1).png" width="200" />
 <img src="Image/Hooded Oni Mask with Raised Gloves (1).png" width="200" />
 <img src="Image/Masked Crimson Hoodie Character (1).png" width="200" />
